@@ -1,0 +1,7 @@
+node_modules/
+crm-backend/node_modules/
+crm-frontend/node_modules/
+.env
+crm-backend/.env
+crm-frontend/.env
+dist/
